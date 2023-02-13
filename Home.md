@@ -4,6 +4,6 @@ Welcome to the 3lm wiki!
 
 3LM is intended to be a structure language for a platform for education.
 
-[Tutorial](tutorial.md)
+[Tutorial](Tutorial)
 
-[The language](language.md)
+[The language](Language)
