@@ -1,11 +1,13 @@
-# 3LM File
+# Tutorial
+
+## 3LM File
 
 A 3LM file (path/to/file.3lm) is a text file that contains a layout for structured data. It is mainly like a markup language.
 Currently it is going to be used for defining books, courses, pages, wikis and educational and teaching information.
 
 In this tutorial we're going to look for one proposed example of using this language.
 
-# Random Example
+## Random Example
 
 The following is an example 3LM file that provides a `Course` object containing two `Page` objects and an `some_id` attribute. The two `Page` objects both contain a `title` and an **implicit body attribute**.
 
@@ -33,9 +35,9 @@ End
 
 Notice that the `Page` objects have no names, thus, their `name` attribute is an empty string.
 
-# Some Questions
+## Some Questions
 
-## What happens when I run this file?
+#### What happens when I run this file?
 
 Typically what will happen is three things:
 
@@ -49,7 +51,7 @@ For example, `json` plugin converts the interpretation to JSON.
 
 The abstract syntax tree nodes are defined in a Python file here: ([AST in Python](https://github.com/kenanmasri/3lm/blob/main/src/e3lm/lang/ast.py))
 
-## Can I use this in my project?
+#### Can I use this in my project?
 
 Yes, you'll have to check the API documentation for it to be useful. Or you can write your own plugin.
 Giving credits is highly appreciated and I'd love to see your project, reach me @kenanmasri!
