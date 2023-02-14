@@ -22,9 +22,9 @@ Class my_name
     attribute = <expression>
     ---
         Body in markdown text.
-        ---
-        SubClass my_sub_name
-        End
+    ---
+    SubClass my_sub_name
+    End
 End
 ```
 
