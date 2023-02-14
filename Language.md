@@ -73,11 +73,11 @@ A block can also have a body component if a body attribute isn't specified.
 Class my_name
     ;attribute = <expression>
     ---
-  I started after 2 ignored spaces.
-  Me too.
-   I start with a space.
-I start early.
-  My indents are none.
+    I started after 2 ignored spaces.
+    Me too.
+     I start with a space.
+  I start early.
+    My indents are none.
 
     ---
     ;another_attribute = <expression>
